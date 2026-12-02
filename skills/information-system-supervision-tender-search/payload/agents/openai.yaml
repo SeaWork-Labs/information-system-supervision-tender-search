@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: 信息系统建设监理招投标商机搜索
+display_name_en: Information Systems Supervision Tender Search
+short_description: 信息系统监理商机首页查询与原文核验
+description: 搜索信息系统建设监理招投标及采购商机，区分独立监理、综合服务和非监理采购，按需核验公告原文。
+default_prompt: 使用 $information-system-supervision-tender-search 搜索信息系统建设监理商机，说明来源与待核验事项。
+examples_zh:
+- 查询江苏近30天信息系统建设监理招投标商机，先看第一页并说明待核验事项。
+- 核验我提供的信息化项目监理公告，整理服务范围、期限、人员和资格要求。
+- 分析信息系统监理招中标情况，说明时间范围、样本覆盖和金额口径。
+examples_en:
+- Find information systems supervision tender opportunities in Jiangsu in the past
+  30 days, starting with page one and noting unverified details.
+- Check my information systems supervision notice for scope, duration, staffing and
+  eligibility requirements.
+- Analyze information systems supervision tenders and awards, explaining the time
+  window, sample coverage and amount definitions.
+interface:
+  display_name: 信息系统建设监理招投标商机搜索
+  short_description: 信息系统监理商机首页查询与原文核验
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $information-system-supervision-tender-search 搜索信息系统建设监理商机，说明来源与待核验事项。
